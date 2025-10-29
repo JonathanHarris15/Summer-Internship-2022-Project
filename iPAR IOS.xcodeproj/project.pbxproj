@@ -1,0 +1,1210 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C460769828A40743002F9D27 /* RowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C460769728A40743002F9D27 /* RowController.swift */; };
+		C47CDCAE28907B7E0006549B /* NotificationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C47CDCAD28907B7E0006549B /* NotificationViewController.swift */; };
+		C48192002877821D009575A2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C48191FF2877821D009575A2 /* AppDelegate.swift */; };
+		C48192022877821D009575A2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C48192012877821D009575A2 /* SceneDelegate.swift */; };
+		C48192042877821D009575A2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C48192032877821D009575A2 /* ViewController.swift */; };
+		C48192072877821D009575A2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C48192052877821D009575A2 /* Main.storyboard */; };
+		C481920928778220009575A2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C481920828778220009575A2 /* Assets.xcassets */; };
+		C481920C28778220009575A2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C481920A28778220009575A2 /* LaunchScreen.storyboard */; };
+		C481921728778221009575A2 /* iPAR_IOSTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C481921628778221009575A2 /* iPAR_IOSTests.swift */; };
+		C481922128778221009575A2 /* iPAR_IOSUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C481922028778221009575A2 /* iPAR_IOSUITests.swift */; };
+		C481922328778221009575A2 /* iPAR_IOSUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C481922228778221009575A2 /* iPAR_IOSUITestsLaunchTests.swift */; };
+		C4A6A658287783EC00E1D89E /* AMFilterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A657287783EC00E1D89E /* AMFilterViewController.swift */; };
+		C4A6A65A287783F300E1D89E /* DashboardTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A659287783F300E1D89E /* DashboardTableViewCell.swift */; };
+		C4A6A65C287783FB00E1D89E /* DashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A65B287783FB00E1D89E /* DashboardViewController.swift */; };
+		C4A6A65E287783FF00E1D89E /* errorsToShowTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A65D287783FF00E1D89E /* errorsToShowTableViewCell.swift */; };
+		C4A6A6602877841900E1D89E /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A65F2877841900E1D89E /* LoginViewController.swift */; };
+		C4A6A6622877841F00E1D89E /* MachineTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A6612877841F00E1D89E /* MachineTableViewCell.swift */; };
+		C4A6A6642877842700E1D89E /* UserViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A6A6632877842700E1D89E /* UserViewController.swift */; };
+		C4C66AA528A18CF100760E68 /* Interface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C4C66AA328A18CF100760E68 /* Interface.storyboard */; };
+		C4C66AA728A18CF300760E68 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C4C66AA628A18CF300760E68 /* Assets.xcassets */; };
+		C4C66AAD28A18CF300760E68 /* iPAR Watch WatchKit Extension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = C4C66AAC28A18CF300760E68 /* iPAR Watch WatchKit Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C4C66AB228A18CF400760E68 /* InterfaceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AB128A18CF400760E68 /* InterfaceController.swift */; };
+		C4C66AB428A18CF400760E68 /* ExtensionDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AB328A18CF400760E68 /* ExtensionDelegate.swift */; };
+		C4C66AB628A18CF400760E68 /* NotificationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AB528A18CF400760E68 /* NotificationController.swift */; };
+		C4C66AB828A18CF400760E68 /* ComplicationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AB728A18CF400760E68 /* ComplicationController.swift */; };
+		C4C66ABA28A18CF500760E68 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C4C66AB928A18CF500760E68 /* Assets.xcassets */; };
+		C4C66AC628A18CF500760E68 /* iPAR_WatchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AC528A18CF500760E68 /* iPAR_WatchTests.swift */; };
+		C4C66AD028A18CF500760E68 /* iPAR_WatchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66ACF28A18CF500760E68 /* iPAR_WatchUITests.swift */; };
+		C4C66AD228A18CF500760E68 /* iPAR_WatchUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AD128A18CF500760E68 /* iPAR_WatchUITestsLaunchTests.swift */; };
+		C4C66AD528A18CF500760E68 /* iPAR Watch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = C4C66AA128A18CF100760E68 /* iPAR Watch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C4C66AE528A1B21A00760E68 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66A9D28A1787600760E68 /* Constants.swift */; };
+		C4C66AE728A1B26100760E68 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C66AE628A1B26100760E68 /* Constants.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C481921328778221009575A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C48191F42877821D009575A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C48191FB2877821D009575A2;
+			remoteInfo = "iPAR IOS";
+		};
+		C481921D28778221009575A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C48191F42877821D009575A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C48191FB2877821D009575A2;
+			remoteInfo = "iPAR IOS";
+		};
+		C4C66AAE28A18CF300760E68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C48191F42877821D009575A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4C66AAB28A18CF300760E68;
+			remoteInfo = "iPAR Watch WatchKit Extension";
+		};
+		C4C66AC228A18CF500760E68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C48191F42877821D009575A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4C66AAB28A18CF300760E68;
+			remoteInfo = "iPAR Watch WatchKit Extension";
+		};
+		C4C66ACC28A18CF500760E68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C48191F42877821D009575A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4C66AA028A18CF100760E68;
+			remoteInfo = "iPAR Watch";
+		};
+		C4C66AD328A18CF500760E68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C48191F42877821D009575A2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4C66AA028A18CF100760E68;
+			remoteInfo = "iPAR Watch";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C4C66AD628A18CF500760E68 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				C4C66AD528A18CF500760E68 /* iPAR Watch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AD928A18CF500760E68 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C4C66AAD28A18CF300760E68 /* iPAR Watch WatchKit Extension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		C460769728A40743002F9D27 /* RowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RowController.swift; sourceTree = "<group>"; };
+		C47CDCAC2889AE370006549B /* iPAR IOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "iPAR IOS.entitlements"; sourceTree = "<group>"; };
+		C47CDCAD28907B7E0006549B /* NotificationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationViewController.swift; sourceTree = "<group>"; };
+		C48191FC2877821D009575A2 /* iPAR IOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iPAR IOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C48191FF2877821D009575A2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C48192012877821D009575A2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C48192032877821D009575A2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C48192062877821D009575A2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		C481920828778220009575A2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C481920B28778220009575A2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C481920D28778220009575A2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C481921228778221009575A2 /* iPAR IOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "iPAR IOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C481921628778221009575A2 /* iPAR_IOSTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPAR_IOSTests.swift; sourceTree = "<group>"; };
+		C481921C28778221009575A2 /* iPAR IOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "iPAR IOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C481922028778221009575A2 /* iPAR_IOSUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPAR_IOSUITests.swift; sourceTree = "<group>"; };
+		C481922228778221009575A2 /* iPAR_IOSUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPAR_IOSUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		C4A6A657287783EC00E1D89E /* AMFilterViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AMFilterViewController.swift; path = "../../iPAR Status Viewer/Tables and UI Test/AMFilterViewController.swift"; sourceTree = "<group>"; };
+		C4A6A659287783F300E1D89E /* DashboardTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DashboardTableViewCell.swift; path = "../../iPAR Status Viewer/Tables and UI Test/DashboardTableViewCell.swift"; sourceTree = "<group>"; };
+		C4A6A65B287783FB00E1D89E /* DashboardViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DashboardViewController.swift; path = "../../iPAR Status Viewer/Tables and UI Test/DashboardViewController.swift"; sourceTree = "<group>"; };
+		C4A6A65D287783FF00E1D89E /* errorsToShowTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = errorsToShowTableViewCell.swift; path = "../../iPAR Status Viewer/Tables and UI Test/errorsToShowTableViewCell.swift"; sourceTree = "<group>"; };
+		C4A6A65F2877841900E1D89E /* LoginViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = LoginViewController.swift; path = "../../iPAR Status Viewer/Tables and UI Test/LoginViewController.swift"; sourceTree = "<group>"; };
+		C4A6A6612877841F00E1D89E /* MachineTableViewCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MachineTableViewCell.swift; path = "../../iPAR Status Viewer/Tables and UI Test/MachineTableViewCell.swift"; sourceTree = "<group>"; };
+		C4A6A6632877842700E1D89E /* UserViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = UserViewController.swift; path = "../../iPAR Status Viewer/Tables and UI Test/UserViewController.swift"; sourceTree = "<group>"; };
+		C4C66A9D28A1787600760E68 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		C4C66AA128A18CF100760E68 /* iPAR Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "iPAR Watch.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4C66AA428A18CF100760E68 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Interface.storyboard; sourceTree = "<group>"; };
+		C4C66AA628A18CF300760E68 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C4C66AAC28A18CF300760E68 /* iPAR Watch WatchKit Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "iPAR Watch WatchKit Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4C66AB128A18CF400760E68 /* InterfaceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterfaceController.swift; sourceTree = "<group>"; };
+		C4C66AB328A18CF400760E68 /* ExtensionDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionDelegate.swift; sourceTree = "<group>"; };
+		C4C66AB528A18CF400760E68 /* NotificationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationController.swift; sourceTree = "<group>"; };
+		C4C66AB728A18CF400760E68 /* ComplicationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplicationController.swift; sourceTree = "<group>"; };
+		C4C66AB928A18CF500760E68 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C4C66ABB28A18CF500760E68 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C4C66ABC28A18CF500760E68 /* PushNotificationPayload.apns */ = {isa = PBXFileReference; lastKnownFileType = text; path = PushNotificationPayload.apns; sourceTree = "<group>"; };
+		C4C66AC128A18CF500760E68 /* iPAR WatchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "iPAR WatchTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4C66AC528A18CF500760E68 /* iPAR_WatchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPAR_WatchTests.swift; sourceTree = "<group>"; };
+		C4C66ACB28A18CF500760E68 /* iPAR WatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "iPAR WatchUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4C66ACF28A18CF500760E68 /* iPAR_WatchUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPAR_WatchUITests.swift; sourceTree = "<group>"; };
+		C4C66AD128A18CF500760E68 /* iPAR_WatchUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iPAR_WatchUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		C4C66AE628A1B26100760E68 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C48191F92877821D009575A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C481920F28778221009575A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C481921928778221009575A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AA928A18CF300760E68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66ABE28A18CF500760E68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AC828A18CF500760E68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C48191F32877821D009575A2 = {
+			isa = PBXGroup;
+			children = (
+				C48191FE2877821D009575A2 /* iPAR IOS */,
+				C481921528778221009575A2 /* iPAR IOSTests */,
+				C481921F28778221009575A2 /* iPAR IOSUITests */,
+				C4C66AA228A18CF100760E68 /* iPAR Watch */,
+				C4C66AB028A18CF400760E68 /* iPAR Watch WatchKit Extension */,
+				C4C66AC428A18CF500760E68 /* iPAR WatchTests */,
+				C4C66ACE28A18CF500760E68 /* iPAR WatchUITests */,
+				C48191FD2877821D009575A2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C48191FD2877821D009575A2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C48191FC2877821D009575A2 /* iPAR IOS.app */,
+				C481921228778221009575A2 /* iPAR IOSTests.xctest */,
+				C481921C28778221009575A2 /* iPAR IOSUITests.xctest */,
+				C4C66AA128A18CF100760E68 /* iPAR Watch.app */,
+				C4C66AAC28A18CF300760E68 /* iPAR Watch WatchKit Extension.appex */,
+				C4C66AC128A18CF500760E68 /* iPAR WatchTests.xctest */,
+				C4C66ACB28A18CF500760E68 /* iPAR WatchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C48191FE2877821D009575A2 /* iPAR IOS */ = {
+			isa = PBXGroup;
+			children = (
+				C4C66A9D28A1787600760E68 /* Constants.swift */,
+				C47CDCAC2889AE370006549B /* iPAR IOS.entitlements */,
+				C48192052877821D009575A2 /* Main.storyboard */,
+				C481920A28778220009575A2 /* LaunchScreen.storyboard */,
+				C48191FF2877821D009575A2 /* AppDelegate.swift */,
+				C48192012877821D009575A2 /* SceneDelegate.swift */,
+				C4A6A65F2877841900E1D89E /* LoginViewController.swift */,
+				C4A6A65B287783FB00E1D89E /* DashboardViewController.swift */,
+				C48192032877821D009575A2 /* ViewController.swift */,
+				C4A6A6632877842700E1D89E /* UserViewController.swift */,
+				C4A6A657287783EC00E1D89E /* AMFilterViewController.swift */,
+				C47CDCAD28907B7E0006549B /* NotificationViewController.swift */,
+				C4A6A6612877841F00E1D89E /* MachineTableViewCell.swift */,
+				C4A6A65D287783FF00E1D89E /* errorsToShowTableViewCell.swift */,
+				C4A6A659287783F300E1D89E /* DashboardTableViewCell.swift */,
+				C481920828778220009575A2 /* Assets.xcassets */,
+				C481920D28778220009575A2 /* Info.plist */,
+			);
+			path = "iPAR IOS";
+			sourceTree = "<group>";
+		};
+		C481921528778221009575A2 /* iPAR IOSTests */ = {
+			isa = PBXGroup;
+			children = (
+				C481921628778221009575A2 /* iPAR_IOSTests.swift */,
+			);
+			path = "iPAR IOSTests";
+			sourceTree = "<group>";
+		};
+		C481921F28778221009575A2 /* iPAR IOSUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C481922028778221009575A2 /* iPAR_IOSUITests.swift */,
+				C481922228778221009575A2 /* iPAR_IOSUITestsLaunchTests.swift */,
+			);
+			path = "iPAR IOSUITests";
+			sourceTree = "<group>";
+		};
+		C4C66AA228A18CF100760E68 /* iPAR Watch */ = {
+			isa = PBXGroup;
+			children = (
+				C4C66AA328A18CF100760E68 /* Interface.storyboard */,
+				C4C66AA628A18CF300760E68 /* Assets.xcassets */,
+			);
+			path = "iPAR Watch";
+			sourceTree = "<group>";
+		};
+		C4C66AB028A18CF400760E68 /* iPAR Watch WatchKit Extension */ = {
+			isa = PBXGroup;
+			children = (
+				C4C66AB128A18CF400760E68 /* InterfaceController.swift */,
+				C4C66AB328A18CF400760E68 /* ExtensionDelegate.swift */,
+				C4C66AB528A18CF400760E68 /* NotificationController.swift */,
+				C4C66AB728A18CF400760E68 /* ComplicationController.swift */,
+				C4C66AB928A18CF500760E68 /* Assets.xcassets */,
+				C4C66ABB28A18CF500760E68 /* Info.plist */,
+				C4C66ABC28A18CF500760E68 /* PushNotificationPayload.apns */,
+				C4C66AE628A1B26100760E68 /* Constants.swift */,
+				C460769728A40743002F9D27 /* RowController.swift */,
+			);
+			path = "iPAR Watch WatchKit Extension";
+			sourceTree = "<group>";
+		};
+		C4C66AC428A18CF500760E68 /* iPAR WatchTests */ = {
+			isa = PBXGroup;
+			children = (
+				C4C66AC528A18CF500760E68 /* iPAR_WatchTests.swift */,
+			);
+			path = "iPAR WatchTests";
+			sourceTree = "<group>";
+		};
+		C4C66ACE28A18CF500760E68 /* iPAR WatchUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C4C66ACF28A18CF500760E68 /* iPAR_WatchUITests.swift */,
+				C4C66AD128A18CF500760E68 /* iPAR_WatchUITestsLaunchTests.swift */,
+			);
+			path = "iPAR WatchUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C48191FB2877821D009575A2 /* iPAR IOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C481922628778221009575A2 /* Build configuration list for PBXNativeTarget "iPAR IOS" */;
+			buildPhases = (
+				C48191F82877821D009575A2 /* Sources */,
+				C48191F92877821D009575A2 /* Frameworks */,
+				C48191FA2877821D009575A2 /* Resources */,
+				C4C66AD628A18CF500760E68 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4C66AD428A18CF500760E68 /* PBXTargetDependency */,
+			);
+			name = "iPAR IOS";
+			productName = "iPAR IOS";
+			productReference = C48191FC2877821D009575A2 /* iPAR IOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C481921128778221009575A2 /* iPAR IOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C481922928778221009575A2 /* Build configuration list for PBXNativeTarget "iPAR IOSTests" */;
+			buildPhases = (
+				C481920E28778221009575A2 /* Sources */,
+				C481920F28778221009575A2 /* Frameworks */,
+				C481921028778221009575A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C481921428778221009575A2 /* PBXTargetDependency */,
+			);
+			name = "iPAR IOSTests";
+			productName = "iPAR IOSTests";
+			productReference = C481921228778221009575A2 /* iPAR IOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C481921B28778221009575A2 /* iPAR IOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C481922C28778221009575A2 /* Build configuration list for PBXNativeTarget "iPAR IOSUITests" */;
+			buildPhases = (
+				C481921828778221009575A2 /* Sources */,
+				C481921928778221009575A2 /* Frameworks */,
+				C481921A28778221009575A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C481921E28778221009575A2 /* PBXTargetDependency */,
+			);
+			name = "iPAR IOSUITests";
+			productName = "iPAR IOSUITests";
+			productReference = C481921C28778221009575A2 /* iPAR IOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C4C66AA028A18CF100760E68 /* iPAR Watch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4C66AE128A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR Watch" */;
+			buildPhases = (
+				C4C66A9F28A18CF100760E68 /* Resources */,
+				C4C66AD928A18CF500760E68 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4C66AAF28A18CF300760E68 /* PBXTargetDependency */,
+			);
+			name = "iPAR Watch";
+			productName = "iPAR Watch";
+			productReference = C4C66AA128A18CF100760E68 /* iPAR Watch.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		C4C66AAB28A18CF300760E68 /* iPAR Watch WatchKit Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4C66AE028A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR Watch WatchKit Extension" */;
+			buildPhases = (
+				C4C66AA828A18CF300760E68 /* Sources */,
+				C4C66AA928A18CF300760E68 /* Frameworks */,
+				C4C66AAA28A18CF300760E68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "iPAR Watch WatchKit Extension";
+			productName = "iPAR Watch WatchKit Extension";
+			productReference = C4C66AAC28A18CF300760E68 /* iPAR Watch WatchKit Extension.appex */;
+			productType = "com.apple.product-type.watchkit2-extension";
+		};
+		C4C66AC028A18CF500760E68 /* iPAR WatchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4C66AE228A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR WatchTests" */;
+			buildPhases = (
+				C4C66ABD28A18CF500760E68 /* Sources */,
+				C4C66ABE28A18CF500760E68 /* Frameworks */,
+				C4C66ABF28A18CF500760E68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4C66AC328A18CF500760E68 /* PBXTargetDependency */,
+			);
+			name = "iPAR WatchTests";
+			productName = "iPAR WatchTests";
+			productReference = C4C66AC128A18CF500760E68 /* iPAR WatchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C4C66ACA28A18CF500760E68 /* iPAR WatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4C66AE328A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR WatchUITests" */;
+			buildPhases = (
+				C4C66AC728A18CF500760E68 /* Sources */,
+				C4C66AC828A18CF500760E68 /* Frameworks */,
+				C4C66AC928A18CF500760E68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4C66ACD28A18CF500760E68 /* PBXTargetDependency */,
+			);
+			name = "iPAR WatchUITests";
+			productName = "iPAR WatchUITests";
+			productReference = C4C66ACB28A18CF500760E68 /* iPAR WatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C48191F42877821D009575A2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					C48191FB2877821D009575A2 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+					C481921128778221009575A2 = {
+						CreatedOnToolsVersion = 13.4.1;
+						TestTargetID = C48191FB2877821D009575A2;
+					};
+					C481921B28778221009575A2 = {
+						CreatedOnToolsVersion = 13.4.1;
+						TestTargetID = C48191FB2877821D009575A2;
+					};
+					C4C66AA028A18CF100760E68 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+					C4C66AAB28A18CF300760E68 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+					C4C66AC028A18CF500760E68 = {
+						CreatedOnToolsVersion = 13.4.1;
+						TestTargetID = C4C66AAB28A18CF300760E68;
+					};
+					C4C66ACA28A18CF500760E68 = {
+						CreatedOnToolsVersion = 13.4.1;
+						TestTargetID = C4C66AA028A18CF100760E68;
+					};
+				};
+			};
+			buildConfigurationList = C48191F72877821D009575A2 /* Build configuration list for PBXProject "iPAR IOS" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C48191F32877821D009575A2;
+			productRefGroup = C48191FD2877821D009575A2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C48191FB2877821D009575A2 /* iPAR IOS */,
+				C481921128778221009575A2 /* iPAR IOSTests */,
+				C481921B28778221009575A2 /* iPAR IOSUITests */,
+				C4C66AA028A18CF100760E68 /* iPAR Watch */,
+				C4C66AAB28A18CF300760E68 /* iPAR Watch WatchKit Extension */,
+				C4C66AC028A18CF500760E68 /* iPAR WatchTests */,
+				C4C66ACA28A18CF500760E68 /* iPAR WatchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C48191FA2877821D009575A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C481920C28778220009575A2 /* LaunchScreen.storyboard in Resources */,
+				C481920928778220009575A2 /* Assets.xcassets in Resources */,
+				C48192072877821D009575A2 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C481921028778221009575A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C481921A28778221009575A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66A9F28A18CF100760E68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4C66AA728A18CF300760E68 /* Assets.xcassets in Resources */,
+				C4C66AA528A18CF100760E68 /* Interface.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AAA28A18CF300760E68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4C66ABA28A18CF500760E68 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66ABF28A18CF500760E68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AC928A18CF500760E68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C48191F82877821D009575A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C48192042877821D009575A2 /* ViewController.swift in Sources */,
+				C47CDCAE28907B7E0006549B /* NotificationViewController.swift in Sources */,
+				C4A6A6642877842700E1D89E /* UserViewController.swift in Sources */,
+				C4A6A65C287783FB00E1D89E /* DashboardViewController.swift in Sources */,
+				C48192002877821D009575A2 /* AppDelegate.swift in Sources */,
+				C4A6A658287783EC00E1D89E /* AMFilterViewController.swift in Sources */,
+				C4A6A6602877841900E1D89E /* LoginViewController.swift in Sources */,
+				C48192022877821D009575A2 /* SceneDelegate.swift in Sources */,
+				C4A6A65E287783FF00E1D89E /* errorsToShowTableViewCell.swift in Sources */,
+				C4A6A65A287783F300E1D89E /* DashboardTableViewCell.swift in Sources */,
+				C4A6A6622877841F00E1D89E /* MachineTableViewCell.swift in Sources */,
+				C4C66AE528A1B21A00760E68 /* Constants.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C481920E28778221009575A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C481921728778221009575A2 /* iPAR_IOSTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C481921828778221009575A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C481922328778221009575A2 /* iPAR_IOSUITestsLaunchTests.swift in Sources */,
+				C481922128778221009575A2 /* iPAR_IOSUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AA828A18CF300760E68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C460769828A40743002F9D27 /* RowController.swift in Sources */,
+				C4C66AE728A1B26100760E68 /* Constants.swift in Sources */,
+				C4C66AB628A18CF400760E68 /* NotificationController.swift in Sources */,
+				C4C66AB828A18CF400760E68 /* ComplicationController.swift in Sources */,
+				C4C66AB428A18CF400760E68 /* ExtensionDelegate.swift in Sources */,
+				C4C66AB228A18CF400760E68 /* InterfaceController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66ABD28A18CF500760E68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4C66AC628A18CF500760E68 /* iPAR_WatchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C66AC728A18CF500760E68 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4C66AD228A18CF500760E68 /* iPAR_WatchUITestsLaunchTests.swift in Sources */,
+				C4C66AD028A18CF500760E68 /* iPAR_WatchUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C481921428778221009575A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C48191FB2877821D009575A2 /* iPAR IOS */;
+			targetProxy = C481921328778221009575A2 /* PBXContainerItemProxy */;
+		};
+		C481921E28778221009575A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C48191FB2877821D009575A2 /* iPAR IOS */;
+			targetProxy = C481921D28778221009575A2 /* PBXContainerItemProxy */;
+		};
+		C4C66AAF28A18CF300760E68 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4C66AAB28A18CF300760E68 /* iPAR Watch WatchKit Extension */;
+			targetProxy = C4C66AAE28A18CF300760E68 /* PBXContainerItemProxy */;
+		};
+		C4C66AC328A18CF500760E68 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4C66AAB28A18CF300760E68 /* iPAR Watch WatchKit Extension */;
+			targetProxy = C4C66AC228A18CF500760E68 /* PBXContainerItemProxy */;
+		};
+		C4C66ACD28A18CF500760E68 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4C66AA028A18CF100760E68 /* iPAR Watch */;
+			targetProxy = C4C66ACC28A18CF500760E68 /* PBXContainerItemProxy */;
+		};
+		C4C66AD428A18CF500760E68 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4C66AA028A18CF100760E68 /* iPAR Watch */;
+			targetProxy = C4C66AD328A18CF500760E68 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C48192052877821D009575A2 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C48192062877821D009575A2 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		C481920A28778220009575A2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C481920B28778220009575A2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		C4C66AA328A18CF100760E68 /* Interface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C4C66AA428A18CF100760E68 /* Base */,
+			);
+			name = Interface.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		C481922428778221009575A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C481922528778221009575A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C481922728778221009575A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "iPAR IOS/iPAR IOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iPAR IOS/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C481922828778221009575A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "iPAR IOS/iPAR IOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iPAR IOS/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C481922A28778221009575A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XYXKD5ZPWC;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPAR IOS.app/iPAR IOS";
+			};
+			name = Debug;
+		};
+		C481922B28778221009575A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XYXKD5ZPWC;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPAR IOS.app/iPAR IOS";
+			};
+			name = Release;
+		};
+		C481922D28778221009575A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XYXKD5ZPWC;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "iPAR IOS";
+			};
+			name = Debug;
+		};
+		C481922E28778221009575A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XYXKD5ZPWC;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "iPAR IOS";
+			};
+			name = Release;
+		};
+		C4C66AD728A18CF500760E68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				IBSC_MODULE = iPAR_Watch_WatchKit_Extension;
+				INFOPLIST_KEY_CFBundleDisplayName = "iPAR Watch";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "KerrPumps.iPAR-IOS";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Debug;
+		};
+		C4C66AD828A18CF500760E68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				IBSC_MODULE = iPAR_Watch_WatchKit_Extension;
+				INFOPLIST_KEY_CFBundleDisplayName = "iPAR Watch";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "KerrPumps.iPAR-IOS";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Release;
+		};
+		C4C66ADA28A18CF500760E68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iPAR Watch WatchKit Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "iPAR Watch WatchKit Extension";
+				INFOPLIST_KEY_CLKComplicationPrincipalClass = "$(PRODUCT_MODULE_NAME).ComplicationController";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKExtensionDelegateClassName = "$(PRODUCT_MODULE_NAME).ExtensionDelegate";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.watchkitapp.watchkitextension";
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Debug;
+		};
+		C4C66ADB28A18CF500760E68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_COMPLICATION_NAME = Complication;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iPAR Watch WatchKit Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "iPAR Watch WatchKit Extension";
+				INFOPLIST_KEY_CLKComplicationPrincipalClass = "$(PRODUCT_MODULE_NAME).ComplicationController";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKExtensionDelegateClassName = "$(PRODUCT_MODULE_NAME).ExtensionDelegate";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.watchkitapp.watchkitextension";
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Release;
+		};
+		C4C66ADC28A18CF500760E68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.iPAR-WatchTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPAR Watch WatchKit Extension.appex/iPAR Watch WatchKit Extension";
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Debug;
+		};
+		C4C66ADD28A18CF500760E68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.iPAR-WatchTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iPAR Watch WatchKit Extension.appex/iPAR Watch WatchKit Extension";
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Release;
+		};
+		C4C66ADE28A18CF500760E68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.iPAR-WatchUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "iPAR Watch";
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Debug;
+		};
+		C4C66ADF28A18CF500760E68 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QY3V3WZ786;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "KerrPumps.iPAR-IOS.iPAR-WatchUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "iPAR Watch";
+				WATCHOS_DEPLOYMENT_TARGET = 8.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C48191F72877821D009575A2 /* Build configuration list for PBXProject "iPAR IOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C481922428778221009575A2 /* Debug */,
+				C481922528778221009575A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C481922628778221009575A2 /* Build configuration list for PBXNativeTarget "iPAR IOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C481922728778221009575A2 /* Debug */,
+				C481922828778221009575A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C481922928778221009575A2 /* Build configuration list for PBXNativeTarget "iPAR IOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C481922A28778221009575A2 /* Debug */,
+				C481922B28778221009575A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C481922C28778221009575A2 /* Build configuration list for PBXNativeTarget "iPAR IOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C481922D28778221009575A2 /* Debug */,
+				C481922E28778221009575A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4C66AE028A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR Watch WatchKit Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4C66ADA28A18CF500760E68 /* Debug */,
+				C4C66ADB28A18CF500760E68 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4C66AE128A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR Watch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4C66AD728A18CF500760E68 /* Debug */,
+				C4C66AD828A18CF500760E68 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4C66AE228A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR WatchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4C66ADC28A18CF500760E68 /* Debug */,
+				C4C66ADD28A18CF500760E68 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4C66AE328A18CF500760E68 /* Build configuration list for PBXNativeTarget "iPAR WatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4C66ADE28A18CF500760E68 /* Debug */,
+				C4C66ADF28A18CF500760E68 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C48191F42877821D009575A2 /* Project object */;
+}
